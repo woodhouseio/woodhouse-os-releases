@@ -1,0 +1,9 @@
+{
+  "channel": "beta",
+  "board": "rpi5",
+  "version": "2026.12.3",
+  "issued": "2026-12-15T22:03:47Z",
+  "url": "https://github.com/woodhouseio/woodhouse-os-releases/releases/download/2026.12.3/woodhouse-os-rpi5-2026.12.3.raucb",
+  "sha256": "7b79ad2429fc5a8c0b0ea4e0819475b168d6540a93e2e5fcc2fd4343ad7a8830",
+  "size": 510539194
+}
