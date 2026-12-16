@@ -1,9 +1,9 @@
 {
   "channel": "beta",
   "board": "rpi4",
-  "version": "2026.12.4",
-  "issued": "2026-12-16T01:44:40Z",
-  "url": "https://github.com/woodhouseio/woodhouse-os-releases/releases/download/2026.12.4/woodhouse-os-rpi4-2026.12.4.raucb",
-  "sha256": "8e2b0c22695a535abdd61b36fb9ec13837aa7f4fdffcdccd2b378b45619cd355",
-  "size": 512464312
+  "version": "2026.12.5",
+  "issued": "2026-12-16T02:12:27Z",
+  "url": "https://github.com/woodhouseio/woodhouse-os-releases/releases/download/2026.12.5/woodhouse-os-rpi4-2026.12.5.raucb",
+  "sha256": "c0aa80ffc14827eab281570fce968f817d6b6e6d13ac70c2ec4ada2fbe05972e",
+  "size": 512529850
 }
